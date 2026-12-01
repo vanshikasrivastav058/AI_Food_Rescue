@@ -1,0 +1,10 @@
+{
+  "name": "AI Food Rescue",
+  "description": "Saving Food, Serving Humanity — Connecting surplus edible food from donors with nearby NGOs, shelters, orphanages, and community kitchens across India.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
